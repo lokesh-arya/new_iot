@@ -1,0 +1,20 @@
+{
+    "run_date": "20260519_055608",
+    "dataset_used": "dataset_20260519_054533.csv",
+    "epochs_run": 14,
+    "batch_size": 64,
+    "window_size": 20,
+    "max_survival_sec_constant": 86400.0,
+    "input_features": [
+        "Time_of_Day_Hours",
+        "Wake_Temp_C",
+        "Battery_Voltage_V",
+        "Wake_Sync_RTT_Sec",
+        "Previous_Cycle_Drift_Sec",
+        "Previous_Sleep_Sec",
+        "Quality_Tier_high_end_robot",
+        "Quality_Tier_low_cost_sensor",
+        "Quality_Tier_standard_device"
+    ],
+    "final_val_loss": 0.00083
+}

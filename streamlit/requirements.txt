@@ -1,0 +1,7 @@
+tensorflow-cpu
+pandas
+numpy
+matplotlib
+plotly
+streamlit
+tqdm

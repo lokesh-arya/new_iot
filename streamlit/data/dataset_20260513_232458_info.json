@@ -1,0 +1,7 @@
+{
+    "run_date": "20260513_232458",
+    "days_per_device": 180,
+    "total_devices": 100,
+    "threshold_ms": 30.0,
+    "total_sleep_cycles_generated": 194663
+}

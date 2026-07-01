@@ -1,0 +1,10 @@
+tensorflow-cpu
+pandas
+numpy
+scikit-learn
+tqdm
+fastapi
+uvicorn
+paho-mqtt
+influxdb-client
+python-dotenv
